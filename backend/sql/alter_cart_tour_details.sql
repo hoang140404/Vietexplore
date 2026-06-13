@@ -1,0 +1,15 @@
+USE vietexplore_db;
+
+ALTER TABLE cart_items
+  ADD COLUMN IF NOT EXISTS departure_date DATE NULL AFTER image,
+  ADD COLUMN IF NOT EXISTS adults INT DEFAULT NULL AFTER departure_date,
+  ADD COLUMN IF NOT EXISTS children INT DEFAULT NULL AFTER adults,
+  ADD COLUMN IF NOT EXISTS pickup_point VARCHAR(255) AFTER children,
+  ADD COLUMN IF NOT EXISTS item_note TEXT AFTER pickup_point;
+
+ALTER TABLE order_items
+  ADD COLUMN IF NOT EXISTS departure_date DATE NULL AFTER quantity,
+  ADD COLUMN IF NOT EXISTS adults INT DEFAULT NULL AFTER departure_date,
+  ADD COLUMN IF NOT EXISTS children INT DEFAULT NULL AFTER adults,
+  ADD COLUMN IF NOT EXISTS pickup_point VARCHAR(255) AFTER children,
+  ADD COLUMN IF NOT EXISTS item_note TEXT AFTER pickup_point;

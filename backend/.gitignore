@@ -1,0 +1,15 @@
+node_modules/
+.env
+npm-debug.log*
+uploads/*
+!uploads/.gitkeep
+!uploads/tours/
+!uploads/tours/.gitkeep
+!uploads/hotels/
+!uploads/hotels/.gitkeep
+!uploads/vehicles/
+!uploads/vehicles/.gitkeep
+!uploads/products/
+!uploads/products/.gitkeep
+!uploads/news/
+!uploads/news/.gitkeep
